@@ -72,8 +72,3 @@ Les différentes expérimentations mettent en évidence l'importance des paramè
 
 Ce projet représente ainsi une base pratique pour approfondir l'étude du Deep Learning, notamment les réseaux de neurones multicouches et les techniques d'apprentissage automatique.
 
-## Captures d'écran des résultats
-
-Les captures d'écran suivantes présentent les différentes expérimentations, visualisations et résultats obtenus au cours des travaux pratiques.
-
-*(Ajouter ici les captures d'écran des résultats de chaque exercice.)*
